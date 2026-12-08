@@ -1,0 +1,1 @@
+## ClassNotes are more relevant than reference books for CIS_1

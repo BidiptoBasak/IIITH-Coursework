@@ -1,8 +1,4 @@
+### To add
 
-# Books
-Digital Design - M. Morris Mano and Michael D.Cileti
-
-## Resources
-DSM SEM1 COMPLETE LECTURES pdf - Dr. Aftab M. Hussain\
-Processor Design pdf - PJ Narayan
-
+Lab Instructions and Reports\
+Question Papers
